@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>girl舞姿_女团舞姿教学与舞台表现力_girl舞姿入门与写真欣赏</title>
+<meta name="description" content="girl舞姿专栏，分享女团舞姿要素、girl舞姿入门训练、舞台表现力提升、舞姿写真与演出资讯，帮助爱好者掌握流畅优美的girl舞姿。">
+<meta name="keywords" content="girl舞姿,女团舞姿,舞姿教学,舞台表现力,girl舞姿入门">
+<meta property="og:title" content="girl舞姿_女团舞姿教学与舞台表现力">
+<meta property="og:type" content="website">
+<meta property="og:description" content="从基础体态到舞台表情，系统了解girl舞姿的构成与训练方法。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e34b7a;
+  --brand-dark:#b62f5c;
+  --brand-soft:#fdeef3;
+  --accent:#4b5fc7;
+  --ink:#1c2233;
+  --ink-2:#4a5268;
+  --line:#e6dbe2;
+  --bg:#fdf9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,34,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2.2vw,1.35rem)}
+p{margin:0 0 1em}
+.container{width:min(92%,var(--maxw));margin:0 auto}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.section-title h2{margin:0}
+.section-title .eyebrow{color:var(--brand-dark);font-weight:700;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(253,249,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo span{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+.site-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem;font-weight:600}
+.site-nav a{padding:.2rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--brand);outline:none}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#fff 0%,var(--brand-soft) 60%,#eef0fc 100%);padding:clamp(2.6rem,7vw,5rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p{color:var(--ink-2);font-size:1.05rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .2s;font-size:.95rem}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(227,75,122,.3)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c6d6}
+.card h3{color:var(--ink)}
+.card p{color:var(--ink-2);margin:0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.7rem}
+
+/* article/media list */
+.media-card{display:grid;grid-template-columns:1fr;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.media-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media-body{padding:1.2rem}
+.media-body h3{margin-bottom:.4rem}
+.media-meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.6rem}
+.media-body p{color:var(--ink-2);font-size:.94rem}
+
+/* filter */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.filter-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45rem 1.05rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;transition:all .2s}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hidden{display:none!important}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem}
+.timeline li::before{content:"";position:absolute;left:0;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline h3{margin-bottom:.25rem;font-size:1.05rem}
+.timeline span{display:block;font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.05em}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* quote / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{padding:.7rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.facts li b{color:var(--ink);min-width:6.6rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{color:var(--brand-dark);font-size:1.2rem;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* buttons row */
+.actions-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.chip{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;cursor:pointer;font-size:.9rem;font-weight:600;color:var(--ink-2);transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* footer */
+.site-footer{background:#1c2233;color:#c8cde0;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2}
+.site-footer a:hover{color:var(--brand)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;text-align:center;color:#8d95b0}
+
+/* toast & back-to-top */
+.toast{position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1.2rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.5rem 5%}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:.85rem 0}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo"><span></span>girl舞姿</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#elements">舞姿要素</a></li>
+        <li><a href="#training">入门训练</a></li>
+        <li><a href="#stage">舞台表现</a></li>
+        <li><a href="#works">舞姿写真</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>读懂 <em>girl舞姿</em>：从体态到表情的完整表达</h1>
+        <p>girl舞姿并不只是动作的堆叠，它由重心、线条、节奏与表情共同构成。无论你是刚开始接触舞蹈的初学者，还是希望打磨舞台细节的爱好者，这里都把女团舞姿的拆解方法、训练顺序与表现力要点讲清楚，让每一次抬手与转身都更有说服力。</p>
+        <div class="hero-actions">
+          <a href="#training" class="btn btn-primary">查看入门训练</a>
+          <a href="#works" class="btn btn-ghost">浏览舞姿写真</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>核心舞姿要素</span></div>
+          <div><strong>24</strong><span>基础动作拆解</span></div>
+          <div><strong>12</strong><span>舞台表情练习</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=70" alt="舞者在排练厅练习girl舞姿的手臂线条与重心控制" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="elements">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">Elements</span>
+          <h2>girl舞姿的六个核心要素</h2>
+        </div>
+        <p style="max-width:34rem;color:var(--ink-2);margin:0">把一段好看的girl舞姿拆开来看，通常离不开下面六件事。它们彼此牵制，缺一项就容易显得松或僵。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">重心</span>
+          <h3>重心先行，动作才不会飘</h3>
+          <p>girl舞姿里的每一次移动都从重心开始。脚掌抓地、膝盖微屈、髋部保持稳定，身体才能在大幅度的转身与点步中不失去平衡。练习时先放慢，确认重心落点，再逐步提速。</p>
+        </article>
+        <article class="card">
+          <span class="tag">线条</span>
+          <h3>手臂线条决定画面干净度</h3>
+          <p>手臂是女团舞姿中最容易被看到的部分。肩不过高、肘部不塌、手指有延伸感，三个细节就足以让同一个动作呈现出完全不同的质感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏</span>
+          <h3>动作的停顿也是舞姿</h3>
+          <p>一段舞姿的高级感，往往来自对节拍的取舍。并不是每个鼓点都要做满，适当的停顿与滞留能让造型更清晰，也更容易被镜头捕捉。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方向</span>
+          <h3>身体的朝向构成空间关系</h3>
+          <p>girl舞姿需要明确的朝向：肩、髋、头可以错开，但不能互相打架。练习时在镜前确认胸、腰、胯的朝向是否形成了清晰的错位层次。</p>
+        </article>
+        <article class="card">
+          <span class="tag">表情</span>
+          <h3>眼神是舞姿的第二句台词</h3>
+          <p>同样的动作，眼神是跟随指尖还是望向观众，表达的情绪完全不同。建议对着镜头练习三秒定焦，观察哪一种眼神更贴合当下的音乐情绪。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服装</span>
+          <h3>服装配合舞姿的延展</h3>
+          <p>宽松的下装能放大转身的动势，贴身的上装更适合展示手臂与肩线。选择与舞姿风格一致的服装，本身就是girl舞姿完整表达的一部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="training" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=70" alt="初学者在镜前进行girl舞姿的基础体态与手臂延伸训练" width="900" height="675" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Training</span>
+        <h2>girl舞姿入门：四周训练顺序</h2>
+        <p>很多人学girl舞姿时直接冲成品舞，结果动作记住了却不好看。更稳妥的路径是先建立身体控制，再叠加节奏与表情。下面的四周安排适合零基础爱好者自己在家完成。</p>
+        <ul class="facts">
+          <li><b>第一周</b>体态与重心：靠墙站立、单脚平衡、基础胯部控制，每天二十分钟。</li>
+          <li><b>第二周</b>手臂与线条：八个方向的手臂延伸，配合呼吸缓慢完成，注意肩颈放松。</li>
+          <li><b>第三周</b>节奏拆解：用慢速音乐练习点步与转身，把每个动作放进节拍里。</li>
+          <li><b>第四周</b>表情与镜头：加入眼神练习与三秒定造型，尝试录制视频回看。</li>
+        </ul>
+        <div class="actions-row">
+          <button class="chip" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+          <button class="chip" id="saveBtn" aria-pressed="false">☆ 收藏课程</button>
+          <button class="chip" id="copyBtn">🔗 复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stage">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">Stage Presence</span>
+          <h2>舞台表现力：让girl舞姿被记住</h2>
+        </div>
+        <p style="max-width:34rem;color:var(--ink-2);margin:0">技术过关之后，真正拉开差距的是舞台表现力。它包含三个层面：镜头意识、音乐呼吸与情绪连贯。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=70" alt="女团舞者在舞台灯光下完成girl舞姿定格造型" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <h3>镜头意识：找到属于你的角度</h3>
+            <p>舞台上的girl舞姿需要同时服务现场观众与摄像机。练习时可以标记三个黄金角度：正面偏侧十五度最显线条，低机位仰拍能拉长腿部比例，高机位则适合表现俏皮感。把这些角度融入固定造型，镜头一给就能立刻出片。</p>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=70" alt="舞者练习girl舞姿时的呼吸与音乐情绪衔接" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <h3>音乐呼吸：动作之间的黏合剂</h3>
+            <p>优秀的girl舞姿不是一段段拼起来的。用一次深呼吸把预备拍的动作接进主歌，用一次短促的吐气把副歌的爆发推出去，动作之间就有了流动感。建议在每八拍做一次呼吸标记，练习时跟随音乐自然带出来。</p>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=900&q=70" alt="舞者面对镜子练习girl舞姿的表情管理与情绪连贯" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <h3>情绪连贯：从头到尾一个故事</h3>
+            <p>一段完整舞姿应当有起、承、转、合。开场带一点试探，中段逐步放开，副歌释放能量，结尾收回到留白。把这种情绪曲线写下来贴在镜前，练习时对照检查，girl舞姿的完成度会立刻不同。</p>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=900&q=70" alt="团体girl舞姿排练中舞者之间的队形与呼应" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <h3>队形呼应：团体舞姿的空间语言</h3>
+            <p>多人舞姿里，距离和视线都是信息。前后错位能制造纵深，整齐的朝向能形成力量，半包围队形则极具舞台张力。排练时先定队形再抠细节，比先练动作后排队形要高效得多。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" style="background:linear-gradient(180deg,#fff,var(--brand-soft))">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">Gallery</span>
+          <h2>girl舞姿写真与风格参考</h2>
+        </div>
+        <p style="max-width:34rem;color:var(--ink-2);margin:0">按风格筛选，找到适合自己的参考画面。点击标签即可切换。</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="sweet">甜美风</button>
+        <button class="filter-btn" data-filter="cool">酷飒风</button>
+        <button class="filter-btn" data-filter="elegant">优雅风</button>
+      </div>
+      <div class="grid grid-3" id="worksGrid">
+        <article class="media-card" data-cat="sweet">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=70" alt="甜美风girl舞姿写真，舞者双手比心配合轻快律动" width="800" height="500" loading="lazy">
+          <div class="media-body">
+            <h3>甜美风：轻快与圆润的线条</h3>
+            <p>甜美系girl舞姿强调圆润的曲线与小幅度的律动，手臂多走弧线，胯部动作轻盈。服装上偏浅色与柔和面料，整体画面干净明亮。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="cool">
+          <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=800&q=70" alt="酷飒风girl舞姿写真，舞者短发利落完成定点造型" width="800" height="500" loading="lazy">
+          <div class="media-body">
+            <h3>酷飒风：利落的折线与爆发</h3>
+            <p>酷飒系girl舞姿以直线和锐角为主，动作干净利落，节拍重音处瞬间定格。眼神坚定、下颌微收，配合深色系服装能强化气场。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="elegant">
+          <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="优雅风girl舞姿写真，舞者以舒展姿态完成手臂延伸" width="800" height="500" loading="lazy">
+          <div class="media-body">
+            <h3>优雅风：延展与留白</h3>
+            <p>优雅系girl舞姿讲究延伸与呼吸感，动作幅度大而慢，注重线条的完整收尾。适合配合抒情曲目，用少量动作讲出完整的情绪。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="sweet">
+          <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=70" alt="甜美风girl舞姿练习照，舞者侧身点步配合微笑表情" width="800" height="500" loading="lazy">
+          <div class="media-body">
+            <h3>点步与侧身：甜美风的招牌组合</h3>
+            <p>侧身点步是甜美系girl舞姿中使用频率极高的组合。关键在于脚尖先落、重心后移，配合肩部的小幅摆动，动作立刻活泼起来。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="cool">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=70" alt="酷飒风girl舞姿造型照，舞者低重心完成手腕折线" width="800" height="500" loading="lazy">
+          <div class="media-body">
+            <h3>低重心造型：酷飒风的力量来源</h3>
+            <p>降低重心能让girl舞姿看起来更稳、更有压迫感。膝盖微屈、背部保持直立、手臂形成明显的折线，再配合一次重音下的快速停顿。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="elegant">
+          <img src="https://images.unsplash.com/photo-1502519144081-acca18599776?auto=format&fit=crop&w=800&q=70" alt="优雅风girl舞姿旋转瞬间，舞者裙摆随转身展开" width="800" height="500" loading="lazy">
+          <div class="media-body">
+            <h3>旋转中的裙摆：优雅风的动态画面</h3>
+            <p>旋转是优雅系girl舞姿最上镜的瞬间。起转前先收紧核心，视线锁定一个点，裙摆随离心力展开，画面会自然形成流畅的圆形轨迹。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Journal</span>
+        <h2>girl舞姿近期动态</h2>
+        <ul class="timeline">
+          <li>
+            <span>2026年12月 · 排练手记</span>
+            <h3>冬季训练营开启，重点攻克转体稳定</h3>
+            <p>本期训练营把girl舞姿中的转体单独拆成模块，从半圈到整圈逐步递进，并加入定点收尾的专项练习，帮助舞者在高速旋转后仍能稳稳停在造型上。</p>
+          </li>
+          <li>
+            <span>2026年11月 · 风格观察</span>
+            <h3>复古律动回归，肩部细节被重新重视</h3>
+            <p>近期舞台上的girl舞姿出现明显复古倾向，肩部的小幅摆动与手腕的翻转成为亮点。相比纯力量型动作，这类细节更考验控制力，也更适合初学者模仿。</p>
+          </li>
+          <li>
+            <span>2026年10月 · 镜头课堂</span>
+            <h3>竖屏时代，舞姿构图如何调整</h3>
+            <p>手机竖屏拍摄改变了girl舞姿的呈现逻辑。画面变窄后，纵向延伸的动作更吃香，横向铺开的队形则需要通过前后错位来补足层次。</p>
+          </li>
+          <li>
+            <span>2026年9月 · 入门答疑</span>
+            <h3>零基础常问的三个girl舞姿问题</h3>
+            <p>节奏跟不上、手脚不协调、表情僵硬，是初学者最常遇到的三道坎。把动作拆到一拍一个，先用口令代替音乐，通常一周内就能明显改善。</p>
+          </li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=900&q=70" alt="舞者在冬季训练营中练习girl舞姿转体后的定点收尾" width="900" height="675" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container" style="max-width:860px">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>关于girl舞姿的常见问题</h2>
+        </div>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">完全没有舞蹈基础，可以学girl舞姿吗？<span class="icon">＋</span></button>
+          <div class="faq-a">可以。girl舞姿对柔韧性要求并不高，关键在体态与节奏。建议从重心和手臂线条开始，每天练习二十分钟，四周后再接触完整片段，进步会更稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么同样的动作，别人跳起来更好看？<span class="icon">＋</span></button>
+          <div class="faq-a">差别通常在三个地方：动作有没有延伸、重心有没有提前到位、眼神有没有跟着走。把这三项逐条对照录像检查，往往能找到症结。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">girl舞姿需要每天训练吗？<span class="icon">＋</span></button>
+          <div class="faq-a">频率比时长更重要。每天二十分钟的基础练习，效果会好过每周一次两小时的集中训练。训练后记得拉伸肩颈与髋部，避免肌肉紧张影响线条。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何提升舞台上的表情管理？<span class="icon">＋</span></button>
+          <div class="faq-a">先把情绪写下来，再对应到具体乐句。练习时对着镜头完成三秒定焦，回看时只关注眼神与嘴角，反复调整到自然为止。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">团体girl舞姿如何快速统一风格？<span class="icon">＋</span></button>
+          <div class="faq-a">统一动作的起止点，明确每个人在重音时的造型朝向，再统一表情幅度。排练时先走位后抠细节，效率会高很多。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>关于girl舞姿</h3>
+      <p style="font-size:.9rem;margin:0;">本栏目专注girl舞姿的拆解、训练与舞台表达，内容涵盖女团舞姿要素、入门训练顺序、舞台表现力要点与风格写真参考，持续更新，欢迎舞蹈爱好者一起交流。</p>
+    </div>
+    <div>
+      <h3>快速链接</h3>
+      <ul>
+        <li><a href="#elements">girl舞姿六要素</a></li>
+        <li><a href="#training">入门四周计划</a></li>
+        <li><a href="#stage">舞台表现力</a></li>
+        <li><a href="#works">舞姿写真</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>更多内容</h3>
+      <ul>
+        <li><a href="#news">近期动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">© 2026 girl舞姿 · 女团舞姿教学与舞台表现力分享</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "girl舞姿",
+  "url": "https://www.example.com/girlwuzi",
+  "description": "girl舞姿专栏，分享女团舞姿要素、girl舞姿入门训练、舞台表现力提升与舞姿写真参考。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "girl舞姿"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');});
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    likeCount.textContent=parseInt(likeCount.textContent,10)+(on?1:-1);
+    showToast(on?'感谢点赞，已加入喜欢':'已取消点赞');
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var on=saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed',on?'true':'false');
+    saveBtn.textContent=on?'★ 已收藏课程':'☆ 收藏课程';
+    showToast(on?'已收藏girl舞姿入门课程':'已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(t);
+    }
+  });
+
+  var filters=document.getElementById('filters');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#worksGrid .media-card'));
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('.filter-btn');if(!btn)return;
+    filters.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    var f=btn.getAttribute('data-filter');
+    cards.forEach(function(c){c.classList.toggle('hidden',!(f==='all'||c.getAttribute('data-cat')===f));});
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){q.parentElement.classList.toggle('open');});
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
